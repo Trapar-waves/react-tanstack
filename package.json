@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.5",
-    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-router": "^1.171.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -54,8 +54,8 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@tanstack/react-devtools": "^0.10.15",
     "@tanstack/react-query-devtools": "^5.108.5",
-    "@tanstack/react-router-devtools": "^1.167.4",
-    "@tanstack/router-plugin": "^1.170.0",
+    "@tanstack/react-router-devtools": "^1.167.5",
+    "@tanstack/router-plugin": "^1.170.1",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "cross-env": "^10.1.0",
