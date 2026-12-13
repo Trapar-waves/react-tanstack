@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/react-tanstack
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/react-tanstack)
@@ -7,13 +11,17 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/react-tanstack/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
 [中文](./readme/README-CN.md) | [日本語](./readme/README-JP.md) | [Русский язык](./readme/README-RU.md)
 
-> A production-ready React template optimized for building modern web applications with the TanStack ecosystem. Provides a complete foundation including state management, routing, data fetching, and build optimization out of the box.
+> Type-safe React template with TanStack Router, TanStack Query, and Tailwind CSS.
 
-![react-tanstack hero](assets/readme/hero.svg)
+![React TanStack](assets/readme/hero.svg)
+
+![React TanStack preview](assets/readme/preview.jpeg)
+
+## 🚀 Live demo
+
+[trapar-waves.github.io/react-tanstack](https://trapar-waves.github.io/react-tanstack/)
 
 ![Features](assets/readme/headers/features.svg)
 
@@ -43,30 +51,26 @@ See the [package.json](./package.json) for a full list of dependencies.
 
 ![Getting Started](assets/readme/headers/getting-started.svg)
 
-## Prerequisites
+### Prerequisites
 
-- Node.js (>= 18.x recommended)
-- Package manager (npm, yarn, or pnpm)
+- Node.js >= 24
+- pnpm, npm, or bun
 
 ### Installation
 
-1. Create a new project using the template:
+```bash
+pnpm create trapar-waves
+```
 
-   ```bash
-   pnpm create trapar-waves
-   ```
+Alternative package managers:
 
-2. Navigate to your project directory and install dependencies:
+```bash
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
+```
 
-   ```bash
-   pnpm install
-   ```
-
-3. Start the development server:
-
-   ```bash
-   pnpm dev
-   ```
+Then pick the `react-tanstack` template, install dependencies with `pnpm install`, and start with `pnpm dev`.
 
 ![Project Structure](assets/readme/headers/project-structure.svg)
 
@@ -85,6 +89,29 @@ See the [package.json](./package.json) for a full list of dependencies.
 ├── eslint.config.js    # ESLint configuration
 └── package.json        # Project dependencies and scripts
 ```
+
+## 🧹 Checklist
+
+- [ ] Update `name` and `description` in `package.json`
+- [ ] Replace the page title and favicon
+- [ ] Change the copyright holder in `LICENSE`
+- [ ] Delete `release.yml` (it publishes to npm) and any `pages.yml` you do not need
+- [ ] Set `BASE_PATH` when deploying under a sub-path
+- [ ] Remove the demo data
+
+## 🧭 Which template?
+
+| Template | Choose it when you need |
+|---|---|
+| React Tailwind | the smallest React + Tailwind base |
+| React Mantine Tailwind | ready-made Mantine components plus Tailwind utilities |
+| React TanStack | type-safe routing and server-state caching |
+| React Ant Design Pro | an enterprise admin or dashboard shell |
+| React Three MapLibre | 3D maps on MapLibre |
+| React VisGL MapLibre | large-scale geospatial visualisation with Deck.gl |
+| Vue Tailwind | a minimal Vue 3 base |
+| CLI Template | a Node CLI with bundling and colored logs |
+| LLM Template | a typed AI app with tests |
 
 ![Contributing](assets/readme/headers/contributing.svg)
 
@@ -107,5 +134,11 @@ MIT License © 2025 Trapar Waves
 
 ## 🔗 Links
 
-- **Repository:** [https://github.com/Trapar-waves/react-tanstack](https://github.com/Trapar-waves/react-tanstack)
-- **Issues:** [https://github.com/Trapar-waves/react-tanstack/issues](https://github.com/Trapar-waves/react-tanstack/issues)
+- **Repository:** https://github.com/Trapar-waves/react-tanstack
+- **Issues:** https://github.com/Trapar-waves/react-tanstack/issues
+- **Website:** https://trapar-waves.github.io/website/
+- **Docs:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Named after the trapar waves of Eureka Seven — we just build templates that ride them.
